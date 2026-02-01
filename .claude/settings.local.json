@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x /home/projects/CloudTemp-Monitor/scripts/*.sh)",
+      "Bash(find /home/projects/CloudTemp-Monitor -type f -name *.go -o -name *.ts -o -name *.tsx -o -name *.json -o -name *.md -o -name *.sh -o -name Dockerfile -o -name *.tf)",
+      "Bash(tree -L 3 -I \"node_modules|dist|bin|.terraform\" /home/projects/CloudTemp-Monitor)",
+      "Bash(find /home/projects/CloudTemp-Monitor -type d -not -path */node_modules/* -not -path */dist/* -not -path */.terraform/*)",
+      "Bash(go build -o ../bin/backend main.go)"
+    ]
+  }
+}
